@@ -1,3 +1,6 @@
+![Uploading image.png…]()
+
+
 # / Skin, /Heal, /Revive, /Giveitem, /Removeitem Chat events + Lib Notifications
 **Save a backup of each file before making any changes.**
 
