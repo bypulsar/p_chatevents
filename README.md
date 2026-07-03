@@ -1,4 +1,4 @@
-[img]https://i.imgur.com/JLJgGRr.png[/img]
+![Banner](https://i.imgur.com/JLJgGRr.png)
 
 # / Skin, /Heal, /Revive, /Giveitem, /Removeitem Chat events + Lib Notifications
 **Save a backup of each file before making any changes.**
